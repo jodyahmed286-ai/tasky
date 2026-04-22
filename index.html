@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎀 Cute Task App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🌸 Welcome -->
+<div id="welcome" class="screen">
+  <div class="decor">🎀🐱💖🐱🎀</div>
+  <h1>welcome to my test app 🎀</h1>
+  <button id="nextBtn" onclick="goLogin()">Next</button>
+</div>
+
+<!-- 👤 Guest -->
+<div id="login" class="screen" style="display:none;">
+  <h2>Continue as Guest</h2>
+  <button onclick="enterApp()">Enter App</button>
+</div>
+
+<!-- 📱 App -->
+<div id="app" style="display:none;">
+
+  <h1>💖 My Tasks 💖</h1>
+
+  <button onclick="requestNotif()">🔔 Enable Notifications</button>
+
+  <input type="text" id="taskInput" placeholder="Write your task...">
+  <input type="datetime-local" id="taskTime">
+  <input type="file" id="taskImage">
+
+  <button onclick="addTask()">Add Task</button>
+
+  <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
